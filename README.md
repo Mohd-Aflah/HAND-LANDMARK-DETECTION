@@ -1,4 +1,4 @@
-# 🖥️ [Live Demo Website](https://hand-landmark-detection.onrender.com/)  
+# 🖥️ [Live Demo Website](https://mohd-aflah.github.io/HAND-LANDMARK-DETECTION/)  
 > Real-Time Hand Gesture Finger Counting using MediaPipe JS, WebRTC & Flask
 
 ---
